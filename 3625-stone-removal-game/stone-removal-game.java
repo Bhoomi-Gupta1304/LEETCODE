@@ -3,9 +3,7 @@ class Solution {
         return can(n,10);
     }
     public boolean can(int n,int k){
-        if(k==0 && n!=0){
-            return false;
-        }
+        
         if(k>n && k%2==0){
             return false;
         }
