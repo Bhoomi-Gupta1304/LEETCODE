@@ -3,13 +3,9 @@ class Solution {
         return can(n,10);
     }
     public boolean can(int n,int k){
-        
-        if(k>n && k%2==0){
+        if(k>n){
             return false;
         }
-        if(k>n && k%2!=0){
-            return true;
-        }
-        return can(n-k,k-1);
+        return !can(n-k,k-1);
     }
 }
